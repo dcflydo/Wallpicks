@@ -127,7 +127,7 @@
   "set.proxyAddress": "プロキシアドレス",
   "set.proxyCustom": "カスタムプロキシを使う",
   "set.proxyDirect": "プロキシを使わない（直接接続）",
-  "set.proxyHint": "形式：127.0.0.1:7890",
+  "set.proxyHint": "ホスト:ポートのみ入力（例 127.0.0.1:7890）",
   "set.proxyInvalid": "アドレス形式が正しくありません。ホスト:ポート（例 127.0.0.1:7890）で入力してください",
   "set.proxyNote": "この設定はデスクトップ版のみ有効です。",
   "set.proxySaved": "プロキシ設定を保存しました",
@@ -227,5 +227,9 @@
   "wp.target.lock": "ロック画面",
   "wp.target.both": "ホームとロック",
   "wp.apply": "壁紙に設定",
-  "wp.rotateHint": "2本指で90°回転 · ドラッグで移動 · スクロールで拡大"
+  "wp.rotateHint": "2本指で90°回転 · ドラッグで移動 · スクロールで拡大",
+  "set.proxyProtocol": "プロトコル",
+  "set.proxyMixed": "ミックス",
+  "set.proxySocks5": "SOCKS5",
+  "set.proxyHttp": "HTTP"
 }
