@@ -127,7 +127,7 @@
   "set.proxyAddress": "代理地址",
   "set.proxyCustom": "使用自定义代理",
   "set.proxyDirect": "不使用代理（直连）",
-  "set.proxyHint": "格式：127.0.0.1:7890",
+  "set.proxyHint": "只需填写 IP:端口，例如 127.0.0.1:7890",
   "set.proxyInvalid": "地址格式不对，应为「主机:端口」，例如 127.0.0.1:7890",
   "set.proxyNote": "此设置仅桌面版生效。",
   "set.proxySaved": "代理设置已保存",
@@ -227,5 +227,9 @@
   "wp.target.lock": "锁屏",
   "wp.target.both": "桌面和锁屏",
   "wp.apply": "设为壁纸",
-  "wp.rotateHint": "双指旋转 90° · 拖动调整 · 滚轮缩放"
+  "wp.rotateHint": "双指旋转 90° · 拖动调整 · 滚轮缩放",
+  "set.proxyProtocol": "代理协议",
+  "set.proxyMixed": "混合",
+  "set.proxySocks5": "SOCKS5",
+  "set.proxyHttp": "HTTP"
 }
