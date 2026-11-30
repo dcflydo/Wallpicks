@@ -158,7 +158,6 @@ Preferences, favourites, download history and the API key are stored locally wit
 
 ### Known limitations
 
-- The web build is a preview only — download and set-wallpaper show an explanatory hint.
 - Site collections are read-only; unfavouriting only affects local favourites.
 
 ### Disclaimer
