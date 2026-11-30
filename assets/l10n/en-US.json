@@ -127,7 +127,7 @@
   "set.proxyAddress": "Proxy address",
   "set.proxyCustom": "Use a custom proxy",
   "set.proxyDirect": "No proxy (direct)",
-  "set.proxyHint": "Format: 127.0.0.1:7890",
+  "set.proxyHint": "Enter host:port only, e.g. 127.0.0.1:7890",
   "set.proxyInvalid": "Invalid address. Use host:port, e.g. 127.0.0.1:7890",
   "set.proxyNote": "Desktop only.",
   "set.proxySaved": "Proxy settings saved",
@@ -227,5 +227,9 @@
   "wp.target.lock": "Lock screen",
   "wp.target.both": "Home & lock",
   "wp.apply": "Set wallpaper",
-  "wp.rotateHint": "Pinch to rotate 90° · drag to pan · scroll to zoom"
+  "wp.rotateHint": "Pinch to rotate 90° · drag to pan · scroll to zoom",
+  "set.proxyProtocol": "Protocol",
+  "set.proxyMixed": "Mixed",
+  "set.proxySocks5": "SOCKS5",
+  "set.proxyHttp": "HTTP"
 }
