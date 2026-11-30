@@ -1,33 +1,33 @@
 {
-  "version": "1.4.5",
-  "build": 91,
-  "date": "2026-11-26",
-  "notes": "修复：8K壁纸崩溃的问题/收藏只读标记偶现丢失问题/SOCKS5解析错误问题/Android相册无权限未申请问题；优化：多指手势优化/刷新打断优化/缓存删除优化；Fixed: Issues causing crashes with 8K wallpapers, occasional loss of read-only tags for favorites, SOCKS5 parsing errors, and failure to request necessary permissions for the Android photo gallery. Optimized: Multi-finger gesture handling, interruption of refresh operations, and cache deletion processes.",
+  "version": "1.5.0",
+  "build": 96,
+  "date": "2026-11-30",
+  "notes": "修复：PC版SOCKS5代理修复，现在支持混合、socks5、http模式了！Fixes:Resolved issues with the SOCKS5 proxy in the PC version; it now supports Mixed, SOCKS5, and HTTP modes!",
   "files": {
     "windows_x64": {
-      "path": "releases/download/1.4.5/Wallpicks_1.4.5_Windows_x64.zip",
-      "sha256": "8fe3ac0d6ab23e69040feafbbab17acc0331ec6343e5e8ca4d2aeb60d0652022",
-      "size": 15593997
+      "path": "releases/download/1.5.0/Wallpicks_1.5.0_Windows_x64.zip",
+      "sha256": "d3b2e738d70380b1d42bc8441182c7223c9107cd9560c2ba1a94ba20da01992a",
+      "size": 15634454
     },
     "linux_x64": {
-      "path": "releases/download/1.4.5/Wallpicks_1.4.5_Linux_x64.tar.gz",
-      "sha256": "8a5d678b3e2b7e0f3dad632371760e04b0cec0734d225de4c30aa9fc67dae1a9",
-      "size": 13302123
+      "path": "releases/download/1.5.0/Wallpicks_1.5.0_Linux_x64.tar.gz",
+      "sha256": "9e3ae14ed78ae41c48a78e2ccd9d709721d5b69b79bdfbff3d8ec442763ab5ae",
+      "size": 13344376
     },
     "linux_deb": {
-      "path": "releases/download/1.4.5/Wallpicks_1.4.5_Linux_x64.deb",
-      "sha256": "b4b7f0e047e1b8fc641c80ac9e2757765d57d95200d0e7c6cdbf8757583cc1a6",
-      "size": 11104236
+      "path": "releases/download/1.5.0/Wallpicks_1.5.0_Linux_x64.deb",
+      "sha256": "956d135f5ed2a909c5d870dd5520feede2ddc4ad0abacea4213b1528226173c3",
+      "size": 11139470
     },
     "android_arm64": {
-      "path": "releases/download/1.4.5/Wallpicks_1.4.5_Android_arm64-v8a.apk",
-      "sha256": "d8b37b05e26caed1be25d65babe21f3c8abf9094be9329f4ec90c1261c70ed63",
-      "size": 22180846
+      "path": "releases/download/1.5.0/Wallpicks_1.5.0_Android_arm64-v8a.apk",
+      "sha256": "20e9e292da9cd9bfa56b57db39008601e97d80fc12936813794e6492285aa799",
+      "size": 22246594
     },
     "android_x86_64": {
-      "path": "releases/download/1.4.5/Wallpicks_1.4.5_Android_x86_64.apk",
-      "sha256": "344249946bff508fb36df7434d1f0f8f0be6a2b960f982627f00ed47f01633fa",
-      "size": 23572430
+      "path": "releases/download/1.5.0/Wallpicks_1.5.0_Android_x86_64.apk",
+      "sha256": "70cda3dc328d3e3220bf63e2ab8b7555c83071996c71df3a06726ad3b30fb184",
+      "size": 23769242
     }
   }
 }
