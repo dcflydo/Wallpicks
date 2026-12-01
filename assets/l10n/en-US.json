@@ -208,7 +208,7 @@
   "update.new": "NEW",
   "update.latest": "Already up to date",
   "update.installTitle": "New version v{v} available",
-  "update.installBody": "What's new:/n{notes}",
+  "update.installBody": "What's new:\n{notes}",
   "update.installConfirm": "Install now",
   "update.installLater": "Later",
   "update.installBackground": "Installing in background. Reopen the app manually when done.",
@@ -231,5 +231,15 @@
   "set.proxyProtocol": "Protocol",
   "set.proxyMixed": "Mixed",
   "set.proxySocks5": "SOCKS5",
-  "set.proxyHttp": "HTTP"
+  "set.proxyHttp": "HTTP",
+  "sub.pur.sfw": "Safe",
+  "sub.pur.sketchy": "Sketchy",
+  "sub.pur.nsfw": "Adult",
+  "sub.sort.toplist": "Toplist",
+  "sub.sort.hot": "Hot",
+  "sub.sort.relevance": "Relevance",
+  "sub.sort.date": "Date added",
+  "sub.sort.views": "Views",
+  "sub.sort.favorites": "Favorites",
+  "sub.sort.random": "Random"
 }
