@@ -231,5 +231,15 @@
   "set.proxyProtocol": "代理协议",
   "set.proxyMixed": "混合",
   "set.proxySocks5": "SOCKS5",
-  "set.proxyHttp": "HTTP"
+  "set.proxyHttp": "HTTP",
+  "sub.pur.sfw": "健康",
+  "sub.pur.sketchy": "模糊",
+  "sub.pur.nsfw": "成人",
+  "sub.sort.toplist": "排行榜",
+  "sub.sort.hot": "热门",
+  "sub.sort.relevance": "相关性",
+  "sub.sort.date": "最新添加",
+  "sub.sort.views": "浏览数",
+  "sub.sort.favorites": "收藏数",
+  "sub.sort.random": "随机"
 }
