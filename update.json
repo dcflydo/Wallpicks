@@ -2,7 +2,7 @@
   "version": "1.6.8",
   "build": 107,
   "date": "2026-12-01",
-  "notes": "新增：标签/相似页轻量筛选条；\n优化：分类/分级的选择逻辑为至少保留一项；\nNew:Lightweight filter bar for tags/similar pages;\nOptimized:The selection logic for categories/hierarchies now requires at least one item to remain selected;",
+  "notes": "新增：标签/相似等子页面轻量筛选条；\n优化：分类/分级的选择逻辑为至少保留一项；\nNew:Lightweight filter bar for tags/similar pages;\nOptimized:The selection logic for categories/hierarchies now requires at least one item to remain selected;",
   "files": {
     "windows_x64": {
       "path": "releases/download/1.6.8/Wallpicks_1.6.8_Windows_x64.zip",
