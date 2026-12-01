@@ -231,5 +231,15 @@
   "set.proxyProtocol": "プロトコル",
   "set.proxyMixed": "ミックス",
   "set.proxySocks5": "SOCKS5",
-  "set.proxyHttp": "HTTP"
+  "set.proxyHttp": "HTTP",
+  "sub.pur.sfw": "健全",
+  "sub.pur.sketchy": "あいまい",
+  "sub.pur.nsfw": "成人",
+  "sub.sort.toplist": "ランキング",
+  "sub.sort.hot": "人気",
+  "sub.sort.relevance": "関連度",
+  "sub.sort.date": "新着",
+  "sub.sort.views": "閲覧数",
+  "sub.sort.favorites": "お気に入り数",
+  "sub.sort.random": "ランダム"
 }
