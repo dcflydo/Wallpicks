@@ -1,33 +1,33 @@
 {
-  "version": "1.6.8",
-  "build": 107,
-  "date": "2026-12-01",
-  "notes": "新增：标签/相似等子页面轻量筛选条；\n优化：分类/分级的选择逻辑为至少保留一项；\nNew:Lightweight filter bar for tags/similar pages;\nOptimized:The selection logic for categories/hierarchies now requires at least one item to remain selected;",
+  "version": "1.7.5",
+  "build": 113,
+  "date": "2026-12-02",
+  "notes": "下载/收藏夹弹出层可展开收起，PC列数按宽度自适应3-4列。\nThe download/favorites pop-up panel can be expanded or collapsed; on PC, the number of columns adapts to the screen width, ranging from 3 to 4 columns.",
   "files": {
     "windows_x64": {
-      "path": "releases/download/1.6.8/Wallpicks_1.6.8_Windows_x64.zip",
-      "sha256": "7948ee6d732566535cc5350370f7ebac665b5b6587dcee2bb4956e8163500e21",
-      "size": 15644053
+      "path": "releases/download/1.7.5/Wallpicks_1.7.5_Windows_x64.zip",
+      "sha256": "6cbdea9ce3c90aa5184e1e492f067b4273af555f178c93ffcbd6f6ebb968f202",
+      "size": 15661635
     },
     "linux_x64": {
-      "path": "releases/download/1.6.8/Wallpicks_1.6.8_Linux_x64.tar.gz",
-      "sha256": "943c5b29ace49c52f73627a17dc61056709c26698320b5b44af5491e45db7ed1",
-      "size": 13360377
+      "path": "releases/download/1.7.5/Wallpicks_1.7.5_Linux_x64.tar.gz",
+      "sha256": "ca878fbc6358659c0d5d9b35bc236f27ddde46766f8f112ba9e8cbc321507ca4",
+      "size": 13373049
     },
     "linux_deb": {
-      "path": "releases/download/1.6.8/Wallpicks_1.6.8_Linux_x64.deb",
-      "sha256": "0a2b3241f6d3e1ec429218ec2e8e8a763f9295a263cd3cc414bd4d1898373682",
-      "size": 11153122
+      "path": "releases/download/1.7.5/Wallpicks_1.7.5_Linux_x64.deb",
+      "sha256": "7088392a10b012eb3c4afa7d563ac7dd511e9236784efee036b4171ddb59d36a",
+      "size": 11160148
     },
     "android_arm64": {
-      "path": "releases/download/1.6.8/Wallpicks_1.6.8_Android_arm64-v8a.apk",
-      "sha256": "1cded07694cfb11b32714e6b85e405229a6d39bdac94848531ffc070bd25204b",
+      "path": "releases/download/1.7.5/Wallpicks_1.7.5_Android_arm64-v8a.apk",
+      "sha256": "8f2d23b63b08d757f24aca4f19ccc2359e260506b72593fae0ace914fc9e41ae",
       "size": 22377742
     },
     "android_x86_64": {
-      "path": "releases/download/1.6.8/Wallpicks_1.6.8_Android_x86_64.apk",
-      "sha256": "1ec4645b1abff064572280e18494da73d38e6f9004b97d305e4f93c17ac0b96c",
-      "size": 23769322
+      "path": "releases/download/1.7.5/Wallpicks_1.7.5_Android_x86_64.apk",
+      "sha256": "1161c4db5e72b9afef89208690108f34335a441cb7e20c410f1d6cc4fc5ba7ad",
+      "size": 23900394
     }
   }
 }
