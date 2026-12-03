@@ -1,33 +1,33 @@
 {
-  "version": "1.7.9",
-  "build": 117,
+  "version": "1.8.1",
+  "build": 119,
   "date": "2026-12-03",
-  "notes": "新增搜索框图片ID直达功能；\n修复点击下载/收藏夹顶部空白处无法收起的问题；\n安卓端更新后出现双APP窗口的问题；\nAdded a feature to navigate directly to an image via its ID using the search bar;\nFixed an issue where clicking the blank area at the top of the Downloads/Favorites section failed to collapse the view;\nResolved an issue on Android where two app windows would appear after an update.",
+  "notes": "连续下滑关闭下载/收藏夹弹出层；首页/网络收藏列表缓存增至240项\nContinuous decline close download/favorites pop-up layer; home page/network favorites list cache increased to 240 items",
   "files": {
     "windows_x64": {
-      "path": "releases/download/1.7.9/Wallpicks_1.7.9_Windows_x64.zip",
-      "sha256": "3325b401699f7783c7ca25acb0921566d45a1684b8c37fbbcac18fba9470301c",
-      "size": 15653591
+      "path": "releases/download/1.8.1/Wallpicks_1.8.1_Windows_x64.zip",
+      "sha256": "6528457a6b438b0e7190e415f8534e32144b88b28b4011432b3c1f54166de961",
+      "size": 15657216
     },
     "linux_x64": {
-      "path": "releases/download/1.7.9/Wallpicks_1.7.9_Linux_x64.tar.gz",
-      "sha256": "86a4100a7fd17b7383de35cf4fdb1d5ac32637e8a28457adce1275d3e8ae2442",
-      "size": 13368142
+      "path": "releases/download/1.8.1/Wallpicks_1.8.1_Linux_x64.tar.gz",
+      "sha256": "b6685eca45a1ba064ec76b303a455bf28dbb543fdaa484a1d0caa609c7660b9d",
+      "size": 13370065
     },
     "linux_deb": {
-      "path": "releases/download/1.7.9/Wallpicks_1.7.9_Linux_x64.deb",
-      "sha256": "81fb64cb70d579b326745a66ff92222a05226d6ad17acbef90db6260975c4972",
-      "size": 11151438
+      "path": "releases/download/1.8.1/Wallpicks_1.8.1_Linux_x64.deb",
+      "sha256": "4b80b749c08f5dd65609c5d611e4d4ec04a654c00767e799e157ade078f8b73c",
+      "size": 11155208
     },
     "android_arm64": {
-      "path": "releases/download/1.7.9/Wallpicks_1.7.9_Android_arm64-v8a.apk",
-      "sha256": "7118497d4d049b5b9a42e58d294737e4bc3ed6167a62689dbdf950b19ed622b5",
+      "path": "releases/download/1.8.1/Wallpicks_1.8.1_Android_arm64-v8a.apk",
+      "sha256": "89d599a71de1aa6202b545ffcec571e590262a825df6e7a49a7d6d93be1b211c",
       "size": 22377810
     },
     "android_x86_64": {
-      "path": "releases/download/1.7.9/Wallpicks_1.7.9_Android_x86_64.apk",
-      "sha256": "220fa61f984b929d1533d58a50bdf866df78ded691329c4c697b4d7e026b02ce",
-      "size": 23834926
+      "path": "releases/download/1.8.1/Wallpicks_1.8.1_Android_x86_64.apk",
+      "sha256": "00c6db4b17a6dbbbabef1ea3899eb0540a5f14641eb677a3cc3e05de7d09b50c",
+      "size": 23900462
     }
   }
 }
