@@ -29,7 +29,7 @@ Browse · Collect · Wallpaper — a native Wallhaven client that also sets your
 
 壁境（Wallpicks）是一个 Wallhaven 壁纸客户端：瀑布流浏览、按关键词 / 分辨率 / 高宽比 / 分级 / 排序筛选、查看大图与标签、收藏、下载，并支持一键设为系统壁纸。
 
-一套 Flutter 代码覆盖 Windows / macOS / Linux / Android 。界面全中文 / 英文 / 日文三语，主题支持自动、浅色与 AMOLED 纯黑深色。
+Flutter 编译，支持 Windows / macOS / Linux / Android 。支持全中文 / 英文 / 日文三语，主题支持自动、浅色与 AMOLED 纯黑深色。
 
 除浏览壁纸之外，它更像个工具：**没有账号体系、没有埋点**，收藏与下载记录只存在这台设备上。
 
