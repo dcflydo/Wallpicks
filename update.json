@@ -1,32 +1,32 @@
 {
-  "version": "1.9.6",
-  "build": 135,
+  "version": "1.9.7",
+  "build": 136,
   "date": "2026-12-04",
   "notes": "查看原图增加转选、放大、图片切换按钮；\n修复收藏夹切栏时弹层误回落到45%\nOptions to view the original image, zoom in, and switch between images;\nFix issue where the pop-up window would incorrectly collapse to 45% of its size when switching tabs within the Favorites section.",
   "files": {
     "windows_x64": {
-      "path": "releases/download/1.9.6/Wallpicks_1.9.6_Windows_x64.zip",
-      "sha256": "89c4093348d9fc7bbb0a1ae14970e063b104ad80933c91637fc7c20288f5809b",
-      "size": 15663093
+      "path": "releases/download/1.9.7/Wallpicks_1.9.7_Windows_x64.zip",
+      "sha256": "1788ef8cb3dc633b7c22f69b190b4bfdca8588808d9e195a108d73963306d763",
+      "size": 15664294
     },
     "linux_x64": {
-      "path": "releases/download/1.9.6/Wallpicks_1.9.6_Linux_x64.tar.gz",
-      "sha256": "006601e21a98d4d653967b3b7d3c71382b64e8852eee55dd86246446d7c6f84b",
-      "size": 13375315
+      "path": "releases/download/1.9.7/Wallpicks_1.9.7_Linux_x64.tar.gz",
+      "sha256": "9ff0b7e39f3009f0518858707d7016d2ce5ed1a57f2b7a4f154d8434378ef1d6",
+      "size": 13377024
     },
     "linux_deb": {
-      "path": "releases/download/1.9.6/Wallpicks_1.9.6_Linux_x64.deb",
-      "sha256": "09bd2cbf832950fcede5533a06287b99242f6bb37fab5084dfc59d3c58ae3002",
-      "size": 11163970
+      "path": "releases/download/1.9.7/Wallpicks_1.9.7_Linux_x64.deb",
+      "sha256": "0e3d82eb9c3f90c96d3a6345c21d031ac6697d95afaaf39335515a2b175c7de2",
+      "size": 11166720
     },
     "android_arm64": {
-      "path": "releases/download/1.9.6/Wallpicks_1.9.6_Android_arm64-v8a.apk",
-      "sha256": "94a20b4357b8dc216665acf48c841275836a927f751f9506af132ce968fcc108",
+      "path": "releases/download/1.9.7/Wallpicks_1.9.7_Android_arm64-v8a.apk",
+      "sha256": "1a3a95dc21381806b9bd88411593e73664c1cb3923ebb8e8e4aeca432e1a8daa",
       "size": 22378342
     },
     "android_x86_64": {
-      "path": "releases/download/1.9.6/Wallpicks_1.9.6_Android_x86_64.apk",
-      "sha256": "364225c486ff062919f800dffa70c77d33f71dd783b999f1b8ccadffc47c6f1a",
+      "path": "releases/download/1.9.7/Wallpicks_1.9.7_Android_x86_64.apk",
+      "sha256": "60bb39d3f49b4f8cf021ea57a99b0c56dbdb5c870cc688dd4af26c5d5e7940cb",
       "size": 23900994
     }
   }
