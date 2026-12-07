@@ -11,7 +11,7 @@ Browse · Collect · Wallpaper — a native Wallhaven client that also sets your
   <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white" alt="Flutter" /></a>
   <a href="#平台支持"><img src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-4B5563" alt="Platforms" /></a>
   <a href="#文案与本地化"><img src="https://img.shields.io/badge/i18n-中文%20%C2%B7%20English%20%C2%B7%20日本語-0A84FF" alt="i18n" /></a>
-  <a href="pubspec.yaml"><img src="https://img.shields.io/badge/version-1.10.6-34C759" alt="Version" /></a>
+  <a href="pubspec.yaml"><img src="https://img.shields.io/badge/version-1.11.0-34C759" alt="Version" /></a>
   <a href="#license"><img src="https://img.shields.io/badge/license-MIT-FF9F0A" alt="License" /></a>
 </p>
 
@@ -56,13 +56,14 @@ Flutter 编译，支持 Windows / macOS / Linux / Android 。支持全中文 / �
 - 左右滑动 / 箭头翻页（PC 悬停显示箭头）；详情结果与下一张原图都会预取。
 - 收藏、下载、设为壁纸三个动作；点击`#图片ID` 可点击复制纯 ID；点标签看同标签的图，点上传人头像看 TA 的图。
 - 信息区：分辨率、文件大小、浏览数、主色、分级、上传时间、标签。
+- 简易筛选：在结果中快速筛选自己需要的东西。
 
 **收藏与下载**
 
 - **本机收藏**：点一下就存在这台设备上，可随时取消，也可在设置里一键清空。
 - **网站收藏**：填 API 密钥 + 网站用户名后只读展示（官方接口不开放写）。
-- 标签：显示已订阅标签功能
-- 已下载面板：显示已下载图片。
+- **标签：** 显示已订阅标签功能
+- **已下载面板：** 显示已下载图片。
 - 下载路径：桌面默认 `图片库 / Wallpicks`，支持自定义路径与系统文件夹选择器；移动端保存并同步到系统图库。
 
 **外观与语言**
