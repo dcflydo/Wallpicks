@@ -1,32 +1,32 @@
 {
-  "version": "1.10.5",
-  "build": 144,
+  "version": "1.10.6",
+  "build": 145,
   "date": "2026-12-07",
   "notes": "优化松手回弹动画；\n修复缓存未达上限就被清理的问题；\n更新检查改为6 小时间隔；\n切换代理后首个请求概率绕过代理；\nOptimized the release-to-rebound animation; \nFixed an issue where the cache was cleared before reaching its limit; \nChanged the update check interval to 6 hours; \nAddressed an issue where the first request after switching proxies might bypass the proxy.",
   "files": {
     "windows_x64": {
-      "path": "releases/download/1.10.5/Wallpicks_1.10.5_Windows_x64.zip",
-      "sha256": "66a8c7d96e1c246d91f294f84a3a578c6f5759b8e9860ff04652519937a87de6",
-      "size": 15673153
+      "path": "releases/download/1.10.6/Wallpicks_1.10.6_Windows_x64.zip",
+      "sha256": "c153beb6e8918432e8d9df8f60f81737bb7bb9d56aa61f61560abd56111fd6ac",
+      "size": 15681189
     },
     "linux_x64": {
-      "path": "releases/download/1.10.5/Wallpicks_1.10.5_Linux_x64.tar.gz",
-      "sha256": "443b6dd20b3a7c37c78e4dd7d4983d86835a918d50e05991ec166d91358f439b",
-      "size": 13383974
+      "path": "releases/download/1.10.6/Wallpicks_1.10.6_Linux_x64.tar.gz",
+      "sha256": "8877303c743596aa57eb6e4287a54d6703bf936ea5ba042c622456aafd94c16e",
+      "size": 13387944
     },
     "linux_deb": {
-      "path": "releases/download/1.10.5/Wallpicks_1.10.5_Linux_x64.deb",
-      "sha256": "eb8f2e2f3e27d34a3cf8a377dd40b85cd3f65e4222a874d42d26a88a38b9333a",
-      "size": 11172398
+      "path": "releases/download/1.10.6/Wallpicks_1.10.6_Linux_x64.deb",
+      "sha256": "a3bc7d116b157d599a89049233332792590ff19b98ea84a1549c096de890809c",
+      "size": 11176078
     },
     "android_arm64": {
-      "path": "releases/download/1.10.5/Wallpicks_1.10.5_Android_arm64-v8a.apk",
-      "sha256": "d31cee992b98b21cab35f7a804db28ae15274283a45f02794a42a9575092438a",
+      "path": "releases/download/1.10.6/Wallpicks_1.10.6_Android_arm64-v8a.apk",
+      "sha256": "66e61ec2c013b80a95ffa6a33492b556c94d685f5480940c212421158ff7ee59",
       "size": 22378342
     },
     "android_x86_64": {
-      "path": "releases/download/1.10.5/Wallpicks_1.10.5_Android_x86_64.apk",
-      "sha256": "fbe7cecb38f90aff3632c190cae078b821eca54ecc914c0005ff34ffbdca53c3",
+      "path": "releases/download/1.10.6/Wallpicks_1.10.6_Android_x86_64.apk",
+      "sha256": "4f69b728acd103bc2ebf9a68b103a763994c0d5bdc6fe95b352825c57d46214d",
       "size": 23900994
     }
   }
