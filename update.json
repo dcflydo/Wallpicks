@@ -1,32 +1,32 @@
 {
-  "version": "1.11.0",
-  "build": 149,
+  "version": "1.11.2",
+  "build": 151,
   "date": "2026-12-07",
-  "notes": "修复滚轮缩放卡顿以及偶现无法缩小问题；\n补全旧版本已下载/本地收藏的图片高宽缺失信息；\nFixed the problem of scroll wheel zooming being stuck and the occasional inability to zoom out;\nComplete the missing height and width information of images downloaded/locally collected in the old version;",
+  "notes": "修复Toast提示没有和按钮水平对齐的问题；\n背景模糊传参失效的问题；\nThe Toast notification was not horizontally aligned with the button;\nParameters for background blurring failed to take effect.",
   "files": {
     "windows_x64": {
-      "path": "releases/download/1.11.0/Wallpicks_1.11.0_Windows_x64.zip",
-      "sha256": "5ecb3b289f3e44f9af1581bdafb24c57501e111b0d491f75787a947ae6c4941f",
-      "size": 15679605
+      "path": "releases/download/1.11.2/Wallpicks_1.11.2_Windows_x64.zip",
+      "sha256": "68ea5cd5e8d40aa665d3dc03b098a2d8b7b844e2b10569603ade777627b9283f",
+      "size": 15683031
     },
     "linux_x64": {
-      "path": "releases/download/1.11.0/Wallpicks_1.11.0_Linux_x64.tar.gz",
-      "sha256": "411d51bfe098747af2d107f5135443ff72038bdcf344175f4708cd4ce5ae13df",
-      "size": 13391077
+      "path": "releases/download/1.11.2/Wallpicks_1.11.2_Linux_x64.tar.gz",
+      "sha256": "173d2abba40511656b61e14816d6e76dc11db5200e40a001cc0b4ca4c6c0fb2b",
+      "size": 13391139
     },
     "linux_deb": {
-      "path": "releases/download/1.11.0/Wallpicks_1.11.0_Linux_x64.deb",
-      "sha256": "9726a174c75890ef4002ad9fe4a7a9b6e089c3c0d7dfc8c2eb0ef0e2f22a1461",
-      "size": 11177752
+      "path": "releases/download/1.11.2/Wallpicks_1.11.2_Linux_x64.deb",
+      "sha256": "55c0fe8425f2f8d9faa321c962d521ddeccb025b5422288a87f67227947e18aa",
+      "size": 11177590
     },
     "android_arm64": {
-      "path": "releases/download/1.11.0/Wallpicks_1.11.0_Android_arm64-v8a.apk",
-      "sha256": "97cb82f8579dd6175d28fe0fa765b3802dabef337063db53d00b80170c369bbd",
+      "path": "releases/download/1.11.2/Wallpicks_1.11.2_Android_arm64-v8a.apk",
+      "sha256": "9d0d64d88adce196c33c5445d4dbcff0e8b6e3845c11778e49b8bdaa27b908e3",
       "size": 22378342
     },
     "android_x86_64": {
-      "path": "releases/download/1.11.0/Wallpicks_1.11.0_Android_x86_64.apk",
-      "sha256": "224f094066862adbdea168f90292dbe2155a6a4cac376a05dbeaba0fa376876d",
+      "path": "releases/download/1.11.2/Wallpicks_1.11.2_Android_x86_64.apk",
+      "sha256": "cb97997b1543ab66dd7e5118d4a0ff92e914440d09b54dee2bf01fe3b7487f82",
       "size": 23900994
     }
   }
