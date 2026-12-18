@@ -1,33 +1,33 @@
 {
-  "version": "1.12.4",
-  "build": 163,
-  "date": "2026-12-14",
-  "notes": "查看原图增加收藏/下载按钮\n重写Windows更新方式\n。修复极端超宽比例图片未适配的问题\nAdded Favorite and Download buttons to the full-size image view.\nRewrote the update mechanism for Windows\nResolved an issue where ultra-wide aspect ratio images were not displayed correctly.",
+  "version": "1.13.1",
+  "build": 166,
+  "date": "2026-12-18",
+  "notes": "标签黑名单功能上线！\n详情页长按或右键屏蔽标签、「标签-黑名单」栏管理可管理\nTag blacklist feature now available!\nLong-press or right-click on a tag within a details page to block it;\nManage your blocked tags via the Tag - Blacklist section",
   "files": {
     "windows_x64": {
-      "path": "releases/download/1.12.4/Wallpicks_1.12.4_Windows_x64.zip",
-      "sha256": "9e5b5119a2a7eab53979807bae4acf8fc4d9c68592b5e3dc01f20d6464b2e197",
-      "size": 15728483
+      "path": "releases/download/1.13.1/Wallpicks_1.13.1_Windows_x64.zip",
+      "sha256": "287381eaaf26441ee53c35d322f54b828b3297610715d8fa7569423716414efb",
+      "size": 15736408
     },
     "linux_x64": {
-      "path": "releases/download/1.12.4/Wallpicks_1.12.4_Linux_x64.tar.gz",
-      "sha256": "ca181828d735b748e35da8d24404813935bac349bc2b53d0c39977f5b48a8088",
-      "size": 13408333
+      "path": "releases/download/1.13.1/Wallpicks_1.13.1_Linux_x64.tar.gz",
+      "sha256": "d54b43ce35ac817a8ca732b17c4bdb018bc3b72f04b966a5e5d60947cfd765e3",
+      "size": 13416893
     },
     "linux_deb": {
-      "path": "releases/download/1.12.4/Wallpicks_1.12.4_Linux_x64.deb",
-      "sha256": "bb9c186dca2b9e855fb338fbefd4370ccb8a00716e129a38c6f4631f37c2a559",
-      "size": 11187516
+      "path": "releases/download/1.13.1/Wallpicks_1.13.1_Linux_x64.deb",
+      "sha256": "f6ce289aefccd3a6cb4484fba7110e70c65e27e6f4dd72dbcaeec20a7682f97a",
+      "size": 11197212
     },
     "android_arm64": {
-      "path": "releases/download/1.12.4/Wallpicks_1.12.4_Android_arm64-v8a.apk",
-      "sha256": "d015f5f77015e1a1f090767c0d5c9dd76cf55a15651572ce9521922031c7066d",
-      "size": 22443822
+      "path": "releases/download/1.13.1/Wallpicks_1.13.1_Android_arm64-v8a.apk",
+      "sha256": "f71e2d8dc1beb60e7af5b424a92865cb3cfd4ad8c4e1f8dbeab1e37fb930aad1",
+      "size": 22444430
     },
     "android_x86_64": {
-      "path": "releases/download/1.12.4/Wallpicks_1.12.4_Android_x86_64.apk",
-      "sha256": "5253efa692508ee1868127aa86e18b4aa7a986177e057297fea096cf0adf12cf",
-      "size": 23900938
+      "path": "releases/download/1.13.1/Wallpicks_1.13.1_Android_x86_64.apk",
+      "sha256": "923f249caba9aca8aecda0ecbb8435d33bef3eed5ac373e2b200af1dd06b440e",
+      "size": 23901546
     }
   }
 }
