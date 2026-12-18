@@ -2,7 +2,7 @@
   "version": "1.13.1",
   "build": 166,
   "date": "2026-12-18",
-  "notes": "标签黑名单功能上线！\n详情页长按或右键屏蔽标签、「标签-黑名单」栏管理可管理\nTag blacklist feature now available!\nLong-press or right-click on a tag within a details page to block it;\nManage your blocked tags via the Tag - Blacklist section",
+  "notes": "标签黑名单功能上线！\n详情页长按或右键屏蔽标签、「收藏夹-标签-黑名单」可管理\nTag blacklist feature now available!\nLong-press or right-click on a tag within a details page to block it;\nManage your blocked tags via the Favorites -  Tag - Blacklist section",
   "files": {
     "windows_x64": {
       "path": "releases/download/1.13.1/Wallpicks_1.13.1_Windows_x64.zip",
